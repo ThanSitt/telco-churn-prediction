@@ -1,0 +1,19 @@
+# Libraries this project needs, pinned to the exact versions it was run with,
+# so the results can be reproduced. Tested on Python 3.13.
+#
+# Install into the project's own virtual environment:
+#   python -m venv .venv
+#   .venv\Scripts\activate            (Windows)   |   source .venv/bin/activate   (Mac/Linux)
+#   pip install -r requirements.txt
+
+pandas==3.1.2          # load and clean the CSV
+pyarrow==26.0.1        # lets pandas save .parquet files (keeps column types)
+numpy==2.5.5           # number crunching
+scikit-learn==1.10.0   # splitting, baselines (logistic regression, random forest), metrics
+lightgbm==4.7.0        # main model: gradient boosting
+catboost==1.2.10       # second boosting model, good with categories
+optuna==5.1.0          # automatic hyperparameter tuning
+shap==0.54.1           # explains which features drive each prediction
+matplotlib==3.11.2     # charts
+joblib==1.6.0          # save / load trained models
+jupyter==1.1.1         # notebooks

@@ -1,0 +1,18 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Rebuilt by the notebooks, no need to version them
+data/processed/
+models/*.joblib
+catboost_info/
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Raw dataset: notebook 01 downloads it from Kaggle on first run
+data/raw/*.csv
